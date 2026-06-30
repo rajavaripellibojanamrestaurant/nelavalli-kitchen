@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "nelavalli-kitchen/package.json", "use": "@vercel/static-build" }
+  ],
+  "outputDirectory": "nelavalli-kitchen/dist",
+  "routes": [
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
